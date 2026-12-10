@@ -75,14 +75,6 @@ seed2snow/
 │   ├── pg_clean.py              # Extract + clean (PySpark)
 │   ├── pg_revenue.py            # Transform: category revenue (PySpark)
 │   └── load_snowflake.py        # Load results into Snowflake
-├── sql/
-│   ├── postgres_schema.sql      # Source table DDL
-│   └── snowflake_setup.sql      # Warehouse, database, schema, target table
-├── data/
-│   └── raw/                     # Source CSV files
-├── .env.example                 # Environment variable template
-├── requirements.txt
-└── README.md
 ```
 
 ---
